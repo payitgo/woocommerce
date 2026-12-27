@@ -14,8 +14,7 @@ and the classic checkout, and with WooCommerce's order tables (HPOS).
    in WordPress (Plugins > Add New > Upload Plugin). Activate it.
 2. Copy a secret API key from your payitgo dashboard (Developers > API keys), one with full
    access (a read-only key cannot create payments): a test key to try it out, a live key for
-   real payments (it works once you have confirmed your email and turned live mode on in the
-   dashboard).
+   real payments (it works once you have confirmed your email).
 3. In WooCommerce > Settings > Payments > payitgo (crypto), paste the key and enable it.
    On save, the plugin asks payitgo whether the key is a test or a live key (an
    unknown key is reported: copy it again from the dashboard).

@@ -4,7 +4,7 @@ Tags: crypto, cryptocurrency, usdt, bitcoin, payments
 Requires at least: 6.3
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.10.0
+Stable tag: 0.10.1
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 
@@ -29,7 +29,7 @@ You need a payitgo account: sign up at [payitgo.co](https://payitgo.co).
 2. In your payitgo dashboard, copy a secret API key with full access (Developers > API keys; a read-only key cannot create payments): a test key to try it out, a live key for real payments.
 3. In WooCommerce > Settings > Payments > payitgo (crypto), paste the key, and enable the payment method.
 
-That is all: the plugin asks payitgo whether the key is a test or a live key when you save the settings. To take real payments, confirm your email, turn live mode on in your payitgo dashboard and use your live key.
+That is all: the plugin asks payitgo whether the key is a test or a live key when you save the settings. To take real payments, confirm your email and use your live key.
 
 == Frequently Asked Questions ==
 
